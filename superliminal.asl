@@ -28,16 +28,15 @@ state("SuperliminalSteam", "2019")
 state("Superliminal", "2020Jul")
 {
     // 0 = load, 200 = menu, 104 = induction, 121 = optical, 132 = cubism, 210 = blackout, 169 = clone, 161 = dollhouse, 78 = labyrinth, 242 = whitespace, 47 = retrospect
-	byte level: "UnityPlayer.dll", 0x1683A80, 0x2C8;
+    byte level: "UnityPlayer.dll", 0x1683A80, 0x2C8;
 
     // 0 = unpaused, 256 = paused
-	int paused: "GameAssembly.dll", 0x1D689E8, 0xB8, 0x0, 0x40;
+    int paused: "GameAssembly.dll", 0x1D689E8, 0xB8, 0x0, 0x40;
 
     // x position
-	float x: "fmodstudio.dll", 0x2B3820, 0xD8;
-    
+    float x: "fmodstudio.dll", 0x2B3820, 0xD8;
     // true whenever any alarm clock is clicked, set back to false when entering a level
-	bool alarm: "fmodstudio.dll", 0x2B3CF0, 0x28, 0x18, 0x170, 0x100, 0x28, 0x80, 0x18;
+    bool alarm: "fmodstudio.dll", 0x2B3CF0, 0x28, 0x18, 0x170, 0x100, 0x28, 0x80, 0x18;
 
     // status arrays for each of the 7 types of player actions.
     byte67 statusFireAlarm     : "UnityPlayer.dll", 0x1692fc0, 0x8, 0xb0, 0x28, 0x90, 0x10, 0x18, 0x30, 0x20;
@@ -52,10 +51,10 @@ state("Superliminal", "2020Jul")
 // duplicate state matching the Steam process name
 state("SuperliminalSteam", "2020Jul")
 {
-	byte level: "UnityPlayer.dll", 0x1683A80, 0x2C8;
-	int paused: "GameAssembly.dll", 0x1D689E8, 0xB8, 0x0, 0x40;
-	float x: "fmodstudio.dll", 0x2B3820, 0xD8;
-	bool alarm: "fmodstudio.dll", 0x2B3CF0, 0x28, 0x18, 0x170, 0x100, 0x28, 0x80, 0x18;
+    byte level: "UnityPlayer.dll", 0x1683A80, 0x2C8;
+    int paused: "GameAssembly.dll", 0x1D689E8, 0xB8, 0x0, 0x40;
+    float x: "fmodstudio.dll", 0x2B3820, 0xD8;
+    bool alarm: "fmodstudio.dll", 0x2B3CF0, 0x28, 0x18, 0x170, 0x100, 0x28, 0x80, 0x18;
 
     byte67 statusFireAlarm     : "UnityPlayer.dll", 0x1692fc0, 0x8, 0xb0, 0x28, 0x90, 0x10, 0x18, 0x30, 0x20;
     byte94 statusExtinguisher  : "UnityPlayer.dll", 0x1692fc0, 0x8, 0xb0, 0x28, 0x90, 0x10, 0x18, 0x48, 0x20;
@@ -127,6 +126,9 @@ state("SuperliminalSteam", "2021")
     long checkpointNamePtr : "UnityPlayer.dll", 0x17c8588, 0x8, 0xb0, 0x28, 0xb0;
     bool alarmStopped : "fmodstudio.dll", 0x2b3cf0, 0x28, 0x18, 0x170, 0x100, 0x28, 0x80, 0x18;
     string255 scene : "UnityPlayer.dll", 0x180b4f8, 0x48, 0x10, 0x0;
+
+    // the counter for achievements
+    uint achv_count : "UnityPlayer.dll", 0x017A9300, 0x8, 0x8, 0xC8, 0xA0, 0xB0, 0x28, 0x84;
 
     byte67 statusFireAlarm     : "UnityPlayer.dll", 0x17c8588, 0x8, 0xb0, 0x28, 0x78, 0x10, 0x18, 0x30, 0x20;
     byte94 statusExtinguisher  : "UnityPlayer.dll", 0x17c8588, 0x8, 0xb0, 0x28, 0x78, 0x10, 0x18, 0x48, 0x20;
@@ -212,6 +214,7 @@ state("Superliminal", "2022")
     long checkpointNamePtr : "UnityPlayer.dll", 0x17f9d28, 0x8, 0xb0, 0x28, 0xb8;
     bool alarmStopped : "UnityPlayer.dll", 0x17f9d28, 0x8, 0xb0, 0x28, 0x141;
     string255 scene : "UnityPlayer.dll", 0x183cf10, 0x48, 0x10, 0x0;
+    uint achv_count : "UnityPlayer.dll", 0x17f9d28, 0x8, 0xb0, 0x28, 0x80, 0x10, 0x30;
 
     byte67 statusFireAlarm     : "UnityPlayer.dll", 0x17f9d28, 0x8, 0xb0, 0x28, 0x78, 0x10, 0x18, 0x30, 0x20;
     byte94 statusExtinguisher  : "UnityPlayer.dll", 0x17f9d28, 0x8, 0xb0, 0x28, 0x78, 0x10, 0x18, 0x48, 0x20;
@@ -229,6 +232,7 @@ state("SuperliminalSteam", "2022")
     long checkpointNamePtr : "UnityPlayer.dll", 0x17f9d28, 0x8, 0xb0, 0x28, 0xb8;
     bool alarmStopped : "UnityPlayer.dll", 0x17f9d28, 0x8, 0xb0, 0x28, 0x141;
     string255 scene : "UnityPlayer.dll", 0x183cf10, 0x48, 0x10, 0x0;
+    uint achv_count : "UnityPlayer.dll", 0x17f9d28, 0x8, 0xb0, 0x28, 0x80, 0x10, 0x30;
 
     byte67 statusFireAlarm     : "UnityPlayer.dll", 0x17f9d28, 0x8, 0xb0, 0x28, 0x78, 0x10, 0x18, 0x30, 0x20;
     byte94 statusExtinguisher  : "UnityPlayer.dll", 0x17f9d28, 0x8, 0xb0, 0x28, 0x78, 0x10, 0x18, 0x48, 0x20;
@@ -246,6 +250,7 @@ state("SuperliminalGOG", "2022")
     long checkpointNamePtr : "UnityPlayer.dll", 0x17f9d28, 0x8, 0xb0, 0x28, 0xb8;
     bool alarmStopped : "UnityPlayer.dll", 0x17f9d28, 0x8, 0xb0, 0x28, 0x141;
     string255 scene : "UnityPlayer.dll", 0x183cf10, 0x48, 0x10, 0x0;
+    uint achv_count : "UnityPlayer.dll", 0x17f9d28, 0x8, 0xb0, 0x28, 0x80, 0x10, 0x30;
 
     byte67 statusFireAlarm     : "UnityPlayer.dll", 0x17f9d28, 0x8, 0xb0, 0x28, 0x78, 0x10, 0x18, 0x30, 0x20;
     byte94 statusExtinguisher  : "UnityPlayer.dll", 0x17f9d28, 0x8, 0xb0, 0x28, 0x78, 0x10, 0x18, 0x48, 0x20;
@@ -278,6 +283,14 @@ startup
     settings.Add("split_on_SodaType", false, "Split on getting each of the 7 soda types", "split_on_collectibles");
     settings.Add("split_on_ActualEggs", false, "Split on collecting literal Easter eggs", "split_on_collectibles");
     settings.SetToolTip("split_on_collectibles", "Only works in game ver 2021 and beyond");
+
+    settings.Add("aa", false, "Split on achievements");
+    settings.SetToolTip("aa", "Only works on the Steam 2021 and all 2022+ versions");
+    settings.Add("aa21", true, "Split on getting 21st achievement", "aa");
+    settings.Add("aa22", true, "Split on getting 22nd achievement", "aa");
+    settings.Add("aa23", true, "Split on getting 23rd achievement", "aa");
+    settings.Add("aa_skip_level", true, "Do not split on level change", "aa");
+    settings.Add("aa_skip_final", true, "Do not split on final alarm clock", "aa");
 
     if (timer.CurrentTimingMethod == TimingMethod.RealTime)
     {
@@ -422,7 +435,7 @@ update
 
 gameTime
 {
-    if (version != "2019" && version != "2020Jul" && !vars.il)
+    if (version != "2019" && version != "2020Jul" && !vars.il && !settings["aa"])
         return TimeSpan.FromSeconds(current.timer);
 
     return null;
@@ -441,8 +454,14 @@ isLoading
     else if (version == "2020Jul")
         loading = current.paused == 256 || current.level == 200 || current.level == 0;
 
-    else
+    else if (!settings["aa"])
         loading = old.timer == current.timer;
+
+    else if (settings["aa"])
+    {
+        const string LoadingScenesPrefix = "Assets/_Levels/_LiveFolder/Misc/LoadingScenes/";
+        loading = current.scene.StartsWith(LoadingScenesPrefix);
+    }
 
     return loading;
 }
@@ -468,6 +487,12 @@ start
     else if (version == "2020Jul")
         startedInduction = current.level == 104 && current.x <= 44.018 && current.x > 43.5;
 
+    else if (settings["aa"])
+    {
+        const string Menu = "Assets/_Levels/_LiveFolder/Misc/StartScreen_Live.unity";
+        startedInduction = !current.scene.StartsWith(Menu);
+    }
+
     else
         startedInduction = current.timer > 0 && old.timer != current.timer;
 
@@ -488,7 +513,7 @@ reset
         inMainMenu = current.level != old.level && current.level == 200;
     }
 
-    else
+    else if (!settings["aa"])
     {
         enteredInduction = old.timer != current.timer && (current.timer < old.timer || old.timer == 0);
 
@@ -516,6 +541,7 @@ split
     bool finalAlarmClicked = false;
     bool checkpointUpdated = false;
     bool collectibleUpdated = false;
+    bool achievementUpdated = false;
 
     if (version == "2019")
     {
@@ -583,5 +609,20 @@ split
             && (settings["split_ParkingLot"] || !vars.cpName.Equals("_ParkingLot"))
             && (settings["split_WalkThroughShadow"] || !vars.cpName.Equals("_WalkThroughShadow"));
 
-    return enteredNextLevel || finalAlarmClicked || checkpointUpdated || collectibleUpdated;
+    // split on achievement if enabled
+    if (settings["aa"])
+    {
+        if (old.achv_count != current.achv_count) {
+            achievementUpdated =
+                (settings["aa21"] && current.achv_count == 21) ||
+                (settings["aa22"] && current.achv_count == 22) ||
+                (settings["aa23"] && current.achv_count == 23);
+        }
+        
+        // by default, don't split on level change & final alarm clock
+        if (settings["aa_skip_level"]) enteredNextLevel = false;
+        if (settings["aa_skip_final"]) finalAlarmClicked = false;
+    }
+
+    return enteredNextLevel || finalAlarmClicked || checkpointUpdated || collectibleUpdated || achievementUpdated;
 }
